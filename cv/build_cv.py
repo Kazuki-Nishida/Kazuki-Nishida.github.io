@@ -59,13 +59,16 @@ def warn(msg: str) -> None:
 
 # ----------------------------------------------------------------- text utils
 _SPACES = re.compile("[    ​ ]")
+_NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
+_ROMAN = {0x2160 + i: n for i, n in enumerate(_NUMERALS)}                # Roman-numeral characters -> I, II, III ...
+_ROMAN.update({0x2170 + i: n.lower() for i, n in enumerate(_NUMERALS)})  # small ones -> i, ii, iii ...
 
 
 def clean(s) -> str:
-    """NFC, ordinary spaces, single-spaced, trimmed."""
+    """NFC, ordinary spaces, Roman-numeral characters as plain letters, single-spaced, trimmed."""
     if s is None:
         return ""
-    s = _SPACES.sub(" ", unicodedata.normalize("NFC", str(s)))
+    s = _SPACES.sub(" ", unicodedata.normalize("NFC", str(s))).translate(_ROMAN)
     return re.sub(r"\s+", " ", s).strip()
 
 

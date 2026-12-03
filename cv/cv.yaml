@@ -206,6 +206,9 @@ publications:
       title: "Differential effect of lactate in predicting mortality in septic patients with or without disseminated intravascular coagulation: a multicenter, retrospective, observational study"
       authors: ["Daisuke Hasegawa", "Kazuki Nishida", "Yoshitaka Hara", "Takahiro Kawaji", "Kazuhiro Moriyama", "Yasuyo Shimomura", "Daisuke Niimi", "Hidefumi Komura", "Osamu Nishida"]
       pages: "35"
+    # researchmap には巻号のみで論文番号が無い（Lung 204, 103 (2026)）
+    "10.1007/s00408-026-00968-x":
+      pages: "103"
 
   # CV に出さない論文（"rm:番号" か DOI）
   exclude: []
