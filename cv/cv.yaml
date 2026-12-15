@@ -185,6 +185,13 @@ publications:
 
   # researchmap にまだ無い論文。DOI が researchmap に現れたら自動で1本にまとまる
   extra:
+    # 2026-12 オンライン公開・巻号未定。researchmap に登録されて巻号が付いたら、この項目は消す（役割は下の roles に登録済み）
+    - title: "Development and Validation of a Risk-Based Rule for Selective Preoperative Urine Culture Testing Before Transurethral Resection of Bladder Tumor: A Retrospective Cohort Study"
+      authors: ["Katsuhiro Onishi", "Kazuki Nishida", "Yurino Yamashita", "Norio Watanabe", "Mitsuru Nishio", "Daisuke Tsuchimoto", "Yoshihiro Yamamoto", "Toru Kimura", "Hiroshi Morioka"]
+      journal: "Journal of Infection and Chemotherapy"
+      date: "2026-12"
+      doi: "10.1016/j.jiac.2026.103148"
+      roles: [co-first]
     - title: "Haemorrhagic event reporting with concomitant gemcitabine and warfarin: a VigiBase disproportionality analysis"
       authors: ["Kazuki Nishida", "Basile Chrétien", "Angelique Da Silva", "Aiko Calabia", "Shigeyuki Matsui", "Tomohiro Terada", "Yuichi Ando"]
       journal: "Frontiers in Pharmacology"
@@ -198,6 +205,7 @@ publications:
   roles:
     "10.1016/j.jvsv.2026.102488": [co-first]
     "10.1371/journal.pone.0352029": [co-first]
+    "10.1016/j.jiac.2026.103148": [co-first]
 
   # researchmap 側の誤記の上書き（DOI か "rm:番号" → 直したい項目）
   overrides:
